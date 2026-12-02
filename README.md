@@ -23,7 +23,7 @@
 1. 游戏内输入 `/xlsettings` → **实验性（Experimental）** → **自定义插件仓库（Custom Plugin Repositories）**。
 2. 添加以下地址并保存：
    ```text
-   https://raw.githubusercontent.com/HanxinQx/FF14ChatBridge/main/pluginmaster.json
+   https://raw.githubusercontent.com/hanxinhx223/FF14ChatBridge/main/pluginmaster.json
    ```
 3. 输入 `/xlplugins` 搜索 **FF14 Chat Bridge** 安装并启用。
 

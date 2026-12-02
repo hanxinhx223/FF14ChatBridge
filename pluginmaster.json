@@ -1,15 +1,15 @@
 [
   {
-    "Author": "HanxinQx",
+    "Author": "hanxinhx223",
     "Name": "FF14 Chat Bridge",
     "InternalName": "FF14ChatBridge",
     "AssemblyVersion": "0.2.0.0",
     "Description": "FF14 国际服日中/中英双向聊天翻译插件：接收翻译支持简/繁体中文，聊天框原生风 J/E、S 快捷按钮，内置 FF14 黑话词表与短语板。",
     "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/HanxinQx/FF14ChatBridge",
+    "RepoUrl": "https://github.com/hanxinhx223/FF14ChatBridge",
     "DalamudApiLevel": 15,
-    "DownloadLinkInstall": "https://github.com/HanxinQx/FF14ChatBridge/releases/latest/download/FF14ChatBridge.zip",
-    "DownloadLinkUpdate": "https://github.com/HanxinQx/FF14ChatBridge/releases/latest/download/FF14ChatBridge.zip",
+    "DownloadLinkInstall": "https://github.com/hanxinhx223/FF14ChatBridge/releases/latest/download/FF14ChatBridge.zip",
+    "DownloadLinkUpdate": "https://github.com/hanxinhx223/FF14ChatBridge/releases/latest/download/FF14ChatBridge.zip",
     "Tags": [
       "chat",
       "translation",

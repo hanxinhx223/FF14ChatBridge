@@ -7,7 +7,7 @@
     <LangVersion>latest</LangVersion>
     <Version>0.2.0</Version>
     <Name>FF14 Chat Bridge</Name>
-    <Author>HanxinQx</Author>
+    <Author>hanxinhx223</Author>
     <Punchline>FF14 国际服日中/中英双向聊天翻译与常用短语。</Punchline>
     <Description>接收日语/英语聊天并显示简/繁体中文译文；聊天框旁原生风 J/E、S 按钮一键翻译预览或直发，内置 FF14 黑话术语纠偏与常用短语板。</Description>
     <Deterministic>true</Deterministic>
