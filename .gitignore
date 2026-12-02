@@ -1,0 +1,22 @@
+# Build outputs
+bin/
+obj/
+dist/
+*.dll
+*.pdb
+*.deps.json
+*.zip
+
+# IDE & user files
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+
+# Local temp & scratch data
+*.csv
+*.log
+SPEC.md
+Data/glossary.json
+!FF14ChatBridge/Data/glossary.json

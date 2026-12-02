@@ -1,0 +1,9 @@
+{
+  "Author": "HanxinQx",
+  "Name": "FF14 Chat Bridge",
+  "InternalName": "FF14ChatBridge",
+  "Punchline": "日中双向聊天翻译和常用短语",
+  "Description": "接收日文聊天并显示中文译文；发送中文前预览日文，提供常用短语板。",
+  "DalamudApiLevel": 15,
+  "Tags": ["chat", "translation", "japanese", "chinese"]
+}
